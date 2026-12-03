@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тернопіль — Файне місто | Головна</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Тернопіль</a>
+      <div class="header-controls">
+        <button id="theme-toggle" class="theme-btn" type="button">🌙 Темна</button>
+        <button id="menu-toggle" class="menu-toggle" type="button">☰ Меню</button>
+      </div>
+      <nav id="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Головна</a></li>
+          <li><a href="history.html">Історія</a></li>
+          <li><a href="places.html">Місця</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+          <li><a href="quiz.html">Вікторина</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Тернопіль — Файне місто над Серетом</h1>
+    <p>
+      Ласкаво просимо на сайт про одне з найзатишніших міст Західної України — Тернопіль.
+      Він розташований у мальовничій місцевості на берегах річки Серет та великого штучного водоймища — Тернопільського ставу.
+    </p>
+
+    <img
+      src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Ternopil_lake_and_church.jpg/1280px-Ternopil_lake_and_church.jpg"
+      alt="Краєвид Тернопільського ставу та міста"
+      class="hero-img"
+    >
+
+    <section class="card">
+      <h2>Чим особливий Тернопіль?</h2>
+      <ul class="styled-list">
+        <li><strong>Тернопільський став:</strong> велике водне плесо просто в межах міста з набережною та острівцем Кохання.</li>
+        <li><strong>Зелені парки:</strong> парк ім. Тараса Шевченка, «Топільче» та сквери для прогулянок у будь-яку пору року.</li>
+        <li><strong>Багата історія:</strong> місто засноване у 1540 році, зі збереженими пам'ятками різних епох.</li>
+        <li><strong>Студентська атмосфера:</strong> активне молодіжне життя, кав'ярні, театри та культурні події.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>До найближчого Дня міста (28 серпня) залишилось:</h2>
+      <div id="city-timer" class="timer-box">
+        <div class="timer-item"><span id="t-days">0</span>Днів</div>
+        <div class="timer-item"><span id="t-hours">00</span>Годин</div>
+        <div class="timer-item"><span id="t-minutes">00</span>Хвилин</div>
+        <div class="timer-item"><span id="t-seconds">00</span>Секунд</div>
+      </div>
+    </section>
+  </main>
+
+  <section class="card">
+      <h2>Мій чек-лист прогулянки Тернополем</h2>
+      <p>Відмічай місця, де вже побував — прогрес зберігається автоматично:</p>
+      <label style="display:block; margin:8px 0; cursor:pointer;">
+        <input type="checkbox" class="walk-check" value="stav"> Пройтися набережною Тернопільського ставу
+      </label>
+      <label style="display:block; margin:8px 0; cursor:pointer;">
+        <input type="checkbox" class="walk-check" value="castle"> Побачити Тернопільський замок
+      </label>
+      <label style="display:block; margin:8px 0; cursor:pointer;">
+        <input type="checkbox" class="walk-check" value="teatralna"> Прогулятися Театральним майданом
+      </label>
+      <label style="display:block; margin:8px 0; cursor:pointer;">
+        <input type="checkbox" class="walk-check" value="park"> Відпочити в парку ім. Тараса Шевченка
+      </label>
+      <p id="checklist-status" style="margin-top:12px; font-weight:600;"></p>
+    </section>
+  </main>
+ <footer>
+    <p>© Сайт про Тернопіль. Створено з любов'ю до рідного міста.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+ 

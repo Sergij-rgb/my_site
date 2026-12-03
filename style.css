@@ -1,0 +1,603 @@
+/* Змінні для світлої та темної теми */
+:root {
+  --bg-color: #f4f7f9;
+  --surface-color: #ffffff;
+  --text-color: #1e293b;
+  --text-muted: #64748b;
+  --primary-color: #0284c7; /* Блакитний (символ Тернопільського ставу) */
+  --primary-hover: #0369a1;
+  --accent-color: #eab308;  /* Золотий/жовтий акцент */
+  --border-color: #e2e8f0;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+body.dark-theme {
+  --bg-color: #0f172a;
+  --surface-color: #1e293b;
+  --text-color: #f1f5f9;
+  --text-muted: #94a3b8;
+  --primary-color: #38bdf8;
+  --primary-hover: #7dd3fc;
+  --accent-color: #facc15;
+  --border-color: #334155;
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+/* Базові налаштування */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+  transition: background-color 0.3s, color 0.3s;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Шапка і навігація */
+header {
+  background-color: var(--surface-color);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--shadow);
+}
+
+.nav-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+nav a:hover, nav a.active {
+  background-color: var(--primary-color);
+  color: #ffffff;
+}
+
+.header-controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.theme-btn, .menu-toggle, .btn {
+  background-color: var(--primary-color);
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.theme-btn:hover, .btn:hover {
+  background-color: var(--primary-hover);
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* Основний контент */
+main {
+  max-width: 1100px;
+  width: 100%;
+  margin: 30px auto;
+  padding: 0 20px;
+  flex: 1;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 16px;
+  color: var(--primary-color);
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin: 24px 0 12px;
+}
+
+p {
+  margin-bottom: 14px;
+}
+
+.card {
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow);
+}
+
+.hero-img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+/* Списки */
+ul.styled-list {
+  margin: 15px 0 20px 25px;
+}
+
+ul.styled-list li {
+  margin-bottom: 8px;
+}
+
+/* Таймер */
+.timer-box {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.timer-item {
+  background-color: var(--bg-color);
+  border: 2px solid var(--primary-color);
+  border-radius: 10px;
+  padding: 15px 20px;
+  text-align: center;
+  min-width: 90px;
+}
+
+.timer-item span {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+/* Таблиця */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+  background-color: var(--surface-color);
+}
+
+th, td {
+  border: 1px solid var(--border-color);
+  padding: 12px 15px;
+  text-align: left;
+}
+
+th {
+  background-color: var(--primary-color);
+  color: #ffffff;
+}
+
+/* Акордеон (Питання - відповідь) */
+.accordion-item {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.accordion-header {
+  width: 100%;
+  text-align: left;
+  background-color: var(--surface-color);
+  color: var(--text-color);
+  padding: 14px 18px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+}
+
+.accordion-body {
+  display: none;
+  padding: 14px 18px;
+  background-color: var(--bg-color);
+  border-top: 1px solid var(--border-color);
+}
+
+.accordion-item.open .accordion-body {
+  display: block;
+}
+
+/* Сітка карток (Цікаві місця) */
+.search-input {
+  width: 100%;
+  padding: 12px 15px;
+  font-size: 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background-color: var(--surface-color);
+  color: var(--text-color);
+  margin-bottom: 20px;
+}
+
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 20px;
+}
+
+.place-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+/* Галерея та модальне вікно */
+.slider-container {
+  text-align: center;
+}
+
+.slider-img {
+  width: 100%;
+  max-height: 450px;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: zoom-in;
+}
+
+.slider-controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.85);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.modal img {
+  max-width: 90%;
+  max-height: 85vh;
+  border-radius: 8px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: #fff;
+  font-size: 2.2rem;
+  cursor: pointer;
+}
+
+/* Вікторина та форми */
+.quiz-question {
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.quiz-question label {
+  display: block;
+  margin: 6px 0;
+  cursor: pointer;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-size: 1rem;
+}
+
+.error-msg {
+  color: #ef4444;
+  font-size: 0.9rem;
+  margin-top: 4px;
+}
+
+.success-msg {
+  color: #22c55e;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+/* Футер */
+footer {
+  background-color: var(--surface-color);
+  border-top: 1px solid var(--border-color);
+  text-align: center;
+  padding: 18px;
+  margin-top: 40px;
+  color: var(--text-muted);
+}
+
+/* Адаптація під телефон */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    width: 100%;
+    display: none;
+    margin-top: 15px;
+  }
+
+  nav.show {
+    display: block;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+}
+main .card {
+  width: 100%;
+  max-width: 1060px;
+  margin-left: auto;
+  margin-right: auto;
+}
+/* === ПЛАВНІСТЬ ТА АНІМАЦІЇ === */
+
+/* М'яка зміна теми на всіх ключових елементах */
+body,
+header,
+footer,
+.card,
+.timer-item,
+.search-input,
+.form-group input,
+.form-group textarea,
+table,
+th,
+td,
+.accordion-header,
+.accordion-body {
+  transition:
+    background-color 0.35s ease,
+    color 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease,
+    transform 0.28s ease,
+    opacity 0.35s ease;
+}
+
+/* Анімація плавної появи контенту */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+main > h1,
+main > p,
+main > .search-input,
+main > .card,
+main > .grid-cards,
+main > form {
+  animation: fadeInUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+main > .card:nth-of-type(2) {
+  animation-delay: 0.06s;
+}
+
+main > .card:nth-of-type(3) {
+  animation-delay: 0.12s;
+}
+
+/* Плавний ефект при наведенні на картки та кнопки */
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.btn:active,
+.theme-btn:active,
+.menu-toggle:active {
+  transform: scale(0.97);
+}
+
+nav a {
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.2s ease;
+}
+
+nav a:hover {
+  transform: translateY(-1px);
+}
+
+/* Плавне розкриття акордеону "Питання — відповідь" */
+.accordion-body {
+  display: block;
+  max-height: 0;
+  opacity: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  border-top-width: 0;
+  overflow: hidden;
+  transition:
+    max-height 0.4s ease,
+    opacity 0.35s ease,
+    padding 0.35s ease,
+    border-width 0.25s ease;
+}
+
+.accordion-item.open .accordion-body {
+  max-height: 300px;
+  opacity: 1;
+  padding-top: 14px;
+  padding-bottom: 14px;
+  border-top-width: 1px;
+}
+
+.accordion-header span {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.accordion-item.open .accordion-header span {
+  transform: rotate(45deg);
+}
+
+/* Плавне зображення в галереї та модальному вікні */
+.slider-img {
+  transition: opacity 0.25s ease, transform 0.3s ease;
+}
+
+.slider-img:hover {
+  transform: scale(1.01);
+}
+
+.slider-img.is-changing {
+  opacity: 0.35;
+}
+
+.modal {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.28s ease;
+}
+
+.modal.open {
+  display: flex;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal img {
+  transform: scale(0.94);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.modal.open img {
+  transform: scale(1);
+}
+
+/* Підсвічування випадкової картки */
+.place-card.random-highlight {
+  border-color: var(--accent-color) !important;
+  box-shadow: 0 0 0 3px rgba(234, 179, 8, 0.45), var(--shadow) !important;
+  transform: translateY(-4px);
+}
+
+/* Повага до налаштувань зменшеної анімації в системі */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+/* === ПАСХАЛКА: РЕЖИМ "ФАЙНЕ МІСТО VIP" === */
+.logo.easter-active {
+  color: var(--accent-color);
+  text-shadow: 0 0 12px rgba(234, 179, 8, 0.55);
+}
+
+.easter-toast {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  z-index: 1200;
+  max-width: 340px;
+  background-color: var(--surface-color);
+  color: var(--text-color);
+  border: 2px solid var(--accent-color);
+  border-radius: 12px;
+  padding: 14px 18px;
+  box-shadow: var(--shadow);
+  font-weight: 600;
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+}
+
+.easter-toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+main {
+  max-width: 1060px;
+  margin-left: auto;
+  margin-right: auto;
+}

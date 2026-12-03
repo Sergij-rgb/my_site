@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тернопіль — Файне місто | Галерея</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Тернопіль</a>
+      <div class="header-controls">
+        <button id="theme-toggle" class="theme-btn" type="button">🌙 Темна</button>
+        <button id="menu-toggle" class="menu-toggle" type="button">☰ Меню</button>
+      </div>
+      <nav id="main-nav">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="history.html">Історія</a></li>
+          <li><a href="places.html">Місця</a></li>
+          <li><a href="gallery.html" class="active">Галерея</a></li>
+          <li><a href="quiz.html">Вікторина</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Фотогалерея Тернополя</h1>
+    <p>Перемикай фотографії кнопками «Назад» і «Далі» або натисни на зображення, щоб відкрити його у великому вікні.</p>
+
+    <section class="card slider-container">
+      <img
+        id="slider-img"
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Ternopil_lake_and_church.jpg/1280px-Ternopil_lake_and_church.jpg"
+        alt="Тернопільський став та краєвид міста"
+        class="slider-img"
+      >
+      <p id="slider-caption">Фото 1 з 3: Тернопільський став та краєвид міста</p>
+
+      <div class="slider-controls">
+        <button id="prev-photo" class="btn" type="button">← Назад</button>
+        <button id="next-photo" class="btn" type="button">Далі →</button>
+      </div>
+    </section>
+
+    <div id="image-modal" class="modal">
+      <span id="modal-close" class="modal-close">&times;</span>
+      <img id="modal-img" src="" alt="Збільшене фото">
+    </div>
+  </main>
+
+  <footer>
+    <p>© Сайт про Тернопіль. Створено з любов'ю до рідного міста.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

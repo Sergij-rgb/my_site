@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тернопіль — Файне місто | Вікторина</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Тернопіль</a>
+      <div class="header-controls">
+        <button id="theme-toggle" class="theme-btn" type="button">🌙 Темна</button>
+        <button id="menu-toggle" class="menu-toggle" type="button">☰ Меню</button>
+      </div>
+      <nav id="main-nav">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="history.html">Історія</a></li>
+          <li><a href="places.html">Місця</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+          <li><a href="quiz.html" class="active">Вікторина</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Вікторина: Наскільки добре ти знаєш Тернопіль?</h1>
+    <p>Обери правильні відповіді на 5 запитань і натисни кнопку, щоб дізнатися свій результат.</p>
+
+    <form id="quiz-form" class="card">
+      <div class="quiz-question">
+        <p><strong>1. У якому році було засновано Тернопіль?</strong></p>
+        <label><input type="radio" name="q1" value="1540"> 1540</label>
+        <label><input type="radio" name="q1" value="1648"> 1648</label>
+        <label><input type="radio" name="q1" value="1256"> 1256</label>
+      </div>
+
+      <div class="quiz-question">
+        <p><strong>2. Хто був засновником міста?</strong></p>
+        <label><input type="radio" name="q2" value="Данило Галицький"> Данило Галицький</label>
+        <label><input type="radio" name="q2" value="Тарновський"> Ян Амор Тарновський</label>
+        <label><input type="radio" name="q2" value="Богдан Хмельницький"> Богдан Хмельницький</label>
+      </div>
+
+      <div class="quiz-question">
+        <p><strong>3. На берегах якої річки розташований Тернопіль?</strong></p>
+        <label><input type="radio" name="q3" value="Збруч"> Збруч</label>
+        <label><input type="radio" name="q3" value="Серет"> Серет</label>
+        <label><input type="radio" name="q3" value="Стрипа"> Стрипа</label>
+      </div>
+
+      <div class="quiz-question">
+        <p><strong>4. Коли відзначають День міста Тернополя?</strong></p>
+        <label><input type="radio" name="q4" value="24 серпня"> 24 серпня</label>
+        <label><input type="radio" name="q4" value="28 серпня"> 28 серпня</label>
+        <label><input type="radio" name="q4" value="14 жовтня"> 14 жовтня</label>
+      </div>
+
+      <div class="quiz-question">
+        <p><strong>5. Як у пісні та серед жителів часто називають Тернопіль?</strong></p>
+        <label><input type="radio" name="q5" value="Місто Лева"> Місто Лева</label>
+        <label><input type="radio" name="q5" value="Файне місто"> Файне місто</label>
+        <label><input type="radio" name="q5" value="Перлина біля моря"> Перлина біля моря</label>
+      </div>
+
+      <button type="submit" class="btn">Перевірити результат</button>
+    </form>
+
+    <div id="quiz-result"></div>
+    <section class="card" id="guess-game">
+      <h2>🎮 Міні-гра: Вгадай місце Тернополя</h2>
+      <p>Читай опис, використовуй підказки за потреби та набирай максимум балів!</p>
+
+      <div style="display: flex; justify-content: space-between; margin-bottom: 12px; font-weight: 600;">
+        <span id="game-round">Раунд: 1 / 5</span>
+        <span id="game-score">Бали: 0</span>
+      </div>
+
+      <div id="game-question" style="font-size: 1.1rem; margin-bottom: 12px; padding: 14px; border-radius: 8px; background-color: var(--bg-color); border: 1px solid var(--border-color);"></div>
+
+      <p id="game-hint" style="color: var(--accent-color); font-weight: 600; min-height: 24px; margin-bottom: 12px;"></p>
+
+      <div id="game-options" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin-bottom: 15px;"></div>
+
+      <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+        <button id="game-hint-btn" class="btn" type="button" style="background-color: #eab308; color: #1e293b;">💡 Підказка (-1 бал)</button>
+        <button id="game-restart-btn" class="btn" type="button" style="display: none;">🔄 Зіграти ще раз</button>
+      </div>
+
+      <p id="game-feedback" style="margin-top: 12px; font-weight: 600;"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© Сайт про Тернопіль. Створено з любов'ю до рідного міста.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

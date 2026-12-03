@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тернопіль — Файне місто | Цікаві місця</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Тернопіль</a>
+      <div class="header-controls">
+        <button id="theme-toggle" class="theme-btn" type="button">🌙 Темна</button>
+        <button id="menu-toggle" class="menu-toggle" type="button">☰ Меню</button>
+      </div>
+      <nav id="main-nav">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="history.html">Історія</a></li>
+          <li><a href="places.html" class="active">Місця</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+          <li><a href="quiz.html">Вікторина</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Цікаві місця Тернополя</h1>
+    <p>Скористайся пошуком, щоб швидко знайти потрібну локацію чи пам'ятку.</p>
+
+    <input
+      type="text"
+      id="place-search"
+      class="search-input"
+      placeholder="Пошук за назвою або описом (наприклад: став, замок, парк, майдан)..."
+    >
+
+    <div style="margin-bottom: 20px;">
+      <button id="random-place-btn" class="btn" type="button">🎲 Випадкове місце для прогулянки</button>
+      <p id="random-place-result" style="margin-top: 10px;"></p>
+    </div>
+
+    <div class="grid-cards">
+      <article class="card place-card">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Ternopil_lake_and_church.jpg/1280px-Ternopil_lake_and_church.jpg"
+          alt="Тернопільський став"
+        >
+        <h2>Тернопільський став</h2>
+        <p>
+          Велике штучне озеро в самому центрі міста, створене у XVI столітті. Популярне місце для прогулянок уздовж набережної, бігу та відпочинку біля води.
+        </p>
+      </article>
+
+      <article class="card place-card">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Ternopil_Castle.jpg/1280px-Ternopil_Castle.jpg"
+          alt="Тернопільський замок"
+        >
+        <h2>Тернопільський замок</h2>
+        <p>
+          Архітектурна пам'ятка ренесансу, збудована у 1540-х роках на березі ставу для захисту міста та торгових шляхів.
+        </p>
+      </article>
+
+      <article class="card place-card">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Teatralna_square_Ternopil.jpg/1280px-Teatralna_square_Ternopil.jpg"
+          alt="Театральний майдан"
+        >
+        <h2>Театральний майдан</h2>
+        <p>
+          Оживлена центральна площа поруч із драматичним театром ім. Т. Г. Шевченка — місце зустрічей, міських заходів і прогулянок.
+        </p>
+      </article>
+
+      <article class="card place-card">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Ternopil_lake_and_church.jpg/800px-Ternopil_lake_and_church.jpg"
+          alt="Парк ім. Тараса Шевченка"
+        >
+        <h2>Парк ім. Тараса Шевченка</h2>
+        <p>
+          Один із найстаріших і найулюбленіших парків міста з алеями, містками, зонами відпочинку та виходом до набережної.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <p>© Сайт про Тернопіль. Створено з любов'ю до рідного міста.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

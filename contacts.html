@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тернопіль — Файне місто | Контакти</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Тернопіль</a>
+      <div class="header-controls">
+        <button id="theme-toggle" class="theme-btn" type="button">🌙 Темна</button>
+        <button id="menu-toggle" class="menu-toggle" type="button">☰ Меню</button>
+      </div>
+      <nav id="main-nav">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="history.html">Історія</a></li>
+          <li><a href="places.html">Місця</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+          <li><a href="quiz.html">Вікторина</a></li>
+          <li><a href="contacts.html" class="active">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Контакти та зворотний зв'язок</h1>
+    <p>Маєш пропозиції, які ще локації Тернополя додати на сайт, або хочеш поділитися враженнями? Напиши нам!</p>
+
+    <section class="card">
+      <h2>Корисна інформація про місто</h2>
+      <ul class="styled-list">
+        <li><strong>Область:</strong> Тернопільська область, Україна</li>
+        <li><strong>Телефонний код міста:</strong> +380 (352)</li>
+        <li><strong>Поштові індекси:</strong> 46000 — 46499</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Форма зворотного зв'язку</h2>
+      <form id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="c-name">Ваше ім'я:</label>
+          <input type="text" id="c-name" placeholder="Введіть ваше ім'я">
+          <div id="err-name" class="error-msg"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="c-email">Електронна пошта (Email):</label>
+          <input type="email" id="c-email" placeholder="example@gmail.com">
+          <div id="err-email" class="error-msg"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="c-message">Повідомлення:</label>
+          <textarea id="c-message" rows="4" placeholder="Напишіть ваше повідомлення..."></textarea>
+          <div id="err-message" class="error-msg"></div>
+        </div>
+
+        <button type="submit" class="btn">Надіслати повідомлення</button>
+        <div id="form-success" class="success-msg"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© Сайт про Тернопіль. Створено з любов'ю до рідного міста.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
